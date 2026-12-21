@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /thank-you/
+Disallow: /framework-request-received/
 
 Sitemap: https://navoraa.com.au/sitemap.xml
