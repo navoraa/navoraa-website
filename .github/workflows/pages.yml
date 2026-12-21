@@ -36,6 +36,7 @@ jobs:
         env:
           NEXT_PUBLIC_BASE_PATH: ""
           NEXT_PUBLIC_SITE_URL: https://navoraa.com.au
+          NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN: ${{ vars.NEXT_PUBLIC_CF_WEB_ANALYTICS_TOKEN }}
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:

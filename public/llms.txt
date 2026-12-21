@@ -1,24 +1,60 @@
 # Navoraa
 
-Navoraa is a Perth, Western Australia-based cloud, enterprise AI, security and platform engineering consultancy serving Australian enterprises and government organisations.
+Navoraa Pty Ltd is an independent Perth, Western Australia-based enterprise AI, Microsoft Cloud, security and platform engineering consultancy serving organisations across Western Australia and Australia.
 
-## Core services
+## Positioning
 
-- Cloud and AI strategy and enterprise architecture
-- Microsoft Cloud Adoption Framework (CAF) and Azure Well-Architected Framework (WAF) assessments
+Turning Enterprise AI Ambition into Intelligent Business Outcomes.
+
+Independent Advice. Purposeful Architecture. Accountable Delivery.
+
+Navoraa combines enterprise AI strategy, governance, Microsoft Cloud architecture and agentic innovation to help organisations achieve secure, scalable and measurable business outcomes.
+
+## Core engagement pathways
+
+### Advise
+- Enterprise AI strategy and readiness
+- AI governance, risk and responsible AI advisory
+- Cloud Adoption Framework (CAF) and Azure Well-Architected Framework (WAF) assessments
+- Microsoft 365 and Copilot readiness
+- Enterprise architecture, target states and roadmaps
+- Security, resilience and technology risk advisory
+
+### Build
+- Enterprise AI platform foundations using Microsoft Foundry and Azure AI capabilities
+- Agentic AI solutions and workflow automation
 - Secure Azure landing zones and cloud foundations
-- Enterprise AI platform foundations and AI enablement
-- Microsoft 365 platform assessment and Microsoft Copilot adoption
-- Platform engineering, DevSecOps and cloud operations
-- FinOps, resilience, security posture and cloud optimisation
+- Integration and application enablement
+- Infrastructure as code, platform engineering and DevSecOps
+- Microsoft 365 and Copilot enablement
 
-## Approach
+### Evolve
+- Agentic cloud operations and intelligent operations
+- AI evaluation, monitoring and lifecycle optimisation
+- AI FinOps, cloud cost and platform optimisation
+- Platform engineering and operational improvement
+- Cyber resilience and continuous assurance
 
-Navoraa connects business intent, architecture, governance and hands-on delivery. Engagements are designed to create clear decisions, secure reusable platforms, accountable operating models and measurable outcomes.
+## Enterprise AI transformation lifecycle
+
+1. Strategy and readiness
+2. Governance and architecture
+3. Platform and solutions
+4. Adoption and operations
+
+## Navoraa Enterprise AI Readiness Framework
+
+A Navoraa-developed maturity assessment approach organised around seven dimensions: AI strategy and business alignment; people, skills and culture; AI operating model and processes; data and information readiness; technology and platform architecture; AI governance, risk and compliance; and security, privacy and responsible AI.
+
+The public overview describes five maturity levels: Initial, Emerging, Developing, Advanced and Optimised. Detailed scoring, weightings, questionnaires and delivery tools are proprietary.
+
+## Founder
+
+Navoraa is led by Amit Kumar, an enterprise cloud, AI, infrastructure and security leader with more than 25 years of professional experience. Credentials include Azure Solutions Architect Expert, Microsoft Certified Trainer and MBA in Information Technology. Prior professional engagements across government, healthcare and energy are not represented as Navoraa client projects unless expressly identified and authorised.
 
 ## Service area
 
-Perth and Western Australia, with services available to organisations across Australia.
+Perth and Western Australia, with services available nationally across Australia.
 
 ## Contact
 
