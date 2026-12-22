@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { AssessmentDimensions, CTASection, FAQList, FrameworkDownload, MaturityLevels, PageHero, PathwayCard, SiteShell } from "../components/site";
+import { AssessmentDimensions, BreadcrumbStructuredData, CTASection, FAQList, FrameworkDownload, MaturityLevels, PageHero, PathwayCard, ServiceStructuredData, SiteShell } from "../components/site";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Transformation",
-  description: "Enterprise AI strategy, readiness, governance, secure AI platforms and agentic innovation for Australian organisations.",
+  title: "Enterprise AI Strategy & Transformation Australia",
+  description: "A business-led approach to enterprise AI strategy, readiness, governance, secure AI platforms and responsible agentic adoption for Australian organisations.",
   alternates: { canonical: "https://navoraa.com.au/enterprise-ai/" },
   openGraph: { title: "Enterprise AI Transformation | Navoraa", description: "A responsible, business-led path from AI ambition to secure enterprise adoption.", url: "https://navoraa.com.au/enterprise-ai/" },
 };
@@ -18,6 +18,8 @@ const faqs = [
 
 export default function EnterpriseAIPage() {
   return <SiteShell><main>
+    <ServiceStructuredData name="Enterprise AI Transformation" serviceType="Enterprise AI strategy, governance and implementation advisory" path="/enterprise-ai/" description="Business-led enterprise AI strategy, readiness, governance, secure platform architecture and responsible adoption for organisations in Perth and across Australia." />
+    <BreadcrumbStructuredData items={[{name:"Home",path:"/"},{name:"Enterprise AI",path:"/enterprise-ai/"}]} />
     <PageHero eyebrow="Enterprise AI transformation" title="From AI ambition to governed enterprise capability." lead="Connect strategy, readiness, responsible AI governance, platform architecture and agentic innovation in one practical transformation journey." secondary="Download the AI Readiness Framework" secondaryHref="#framework-download" />
     <section className="section-pad transformation-lifecycle">
       <div className="section-heading"><div><p className="section-kicker">One end-to-end lifecycle</p><h2>Four stages.<br/><span>Three ways to engage.</span></h2></div><p>Navoraa connects the decisions, platforms and operating practices that move AI from isolated experiments into useful, secure and measurable enterprise capability.</p></div>
