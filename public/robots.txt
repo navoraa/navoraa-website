@@ -1,6 +1,8 @@
+# Search crawlers are permitted. Thank-you pages carry page-level noindex directives.
+User-agent: OAI-SearchBot
+Allow: /
+
 User-agent: *
 Allow: /
-Disallow: /thank-you/
-Disallow: /framework-request-received/
 
 Sitemap: https://navoraa.com.au/sitemap.xml
