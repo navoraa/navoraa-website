@@ -179,12 +179,12 @@ export function ServiceStructuredData({
   serviceType: string;
   path: string;
 }) {
-  const url = \`https://navoraa.com.au\${path}\`;
+  const url = "https://navoraa.com.au" + path;
   return (
     <StructuredData data={{
       "@context": "https://schema.org",
       "@type": "Service",
-      "@id": \`\${url}#service\`,
+      "@id": url + "#service",
       name,
       description,
       serviceType,
@@ -208,7 +208,7 @@ export function BreadcrumbStructuredData({ items }: { items: { name: string; pat
         "@type": "ListItem",
         position: index + 1,
         name: item.name,
-        item: \`https://navoraa.com.au\${item.path}\`
+        item: "https://navoraa.com.au" + item.path
       }))
     }} />
   );
