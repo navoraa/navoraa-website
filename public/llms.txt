@@ -10,6 +10,13 @@ Independent Advice. Purposeful Architecture. Accountable Delivery.
 
 Navoraa combines enterprise AI strategy, governance, Microsoft Cloud architecture and agentic innovation to help organisations achieve secure, scalable and measurable business outcomes.
 
+## Primary service pages
+
+- Enterprise AI Transformation: https://navoraa.com.au/enterprise-ai/
+- Enterprise AI Readiness Assessment: https://navoraa.com.au/enterprise-ai-readiness-assessment/
+- Azure AI Platform and Landing Zone Architecture: https://navoraa.com.au/azure-ai-platform/
+- Agentic Cloud Operations and AI FinOps: https://navoraa.com.au/agentic-cloud-operations/
+
 ## Core engagement pathways
 
 ### Advise
@@ -35,18 +42,19 @@ Navoraa combines enterprise AI strategy, governance, Microsoft Cloud architectur
 - Platform engineering and operational improvement
 - Cyber resilience and continuous assurance
 
-## Enterprise AI transformation lifecycle
-
-1. Strategy and readiness
-2. Governance and architecture
-3. Platform and solutions
-4. Adoption and operations
-
 ## Navoraa Enterprise AI Readiness Framework
 
 A Navoraa-developed maturity assessment approach organised around seven dimensions: AI strategy and business alignment; people, skills and culture; AI operating model and processes; data and information readiness; technology and platform architecture; AI governance, risk and compliance; and security, privacy and responsible AI.
 
 The public overview describes five maturity levels: Initial, Emerging, Developing, Advanced and Optimised. Detailed scoring, weightings, questionnaires and delivery tools are proprietary.
+
+## Azure AI platform architecture
+
+Navoraa's Azure AI platform work considers identity and access, network isolation and private connectivity, platform and model services, data and knowledge integration, governance and security controls, infrastructure as code, evaluation, observability, cost management and operational ownership. Architecture is tailored to workload, data sensitivity, risk and existing cloud foundations.
+
+## Agentic cloud operations and FinOps
+
+Navoraa approaches operational agents through bounded tasks, least-privilege identities, explicit tool permissions, evaluation, monitoring, auditability, fallback and human approval for consequential changes. FinOps work connects cost visibility, allocation, architecture, engineering ownership and continuous optimisation.
 
 ## Founder
 
