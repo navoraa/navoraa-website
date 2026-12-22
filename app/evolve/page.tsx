@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { CTASection, FAQList, PageHero, SiteShell } from "../components/site";
+import { BreadcrumbStructuredData, CTASection, FAQList, PageHero, ServiceStructuredData, SiteShell } from "../components/site";
 export const metadata: Metadata = {
- title: "Evolve | Agentic Operations, FinOps and Cloud Optimisation",
- description: "Improve cloud, AI and platform operations with agentic operations, FinOps, resilience, security uplift and continuous improvement from Navoraa.",
+ title: "Agentic Cloud Operations & Azure FinOps Consulting",
+ description: "Improve Azure and AI operations with controlled agentic automation, FinOps, cloud cost optimisation, resilience and continuous improvement from Navoraa.",
  alternates: { canonical: "https://navoraa.com.au/evolve/" },
 };
 const faqs = [
@@ -13,6 +13,8 @@ const faqs = [
 ];
 export default function EvolvePage() {
  return <SiteShell><main>
+  <ServiceStructuredData name="Agentic Cloud Operations and AI FinOps" serviceType="Cloud operations, agentic automation and FinOps advisory" path="/evolve/" description="Operational improvement through bounded agentic automation, cloud and AI cost management, resilience and continuous assurance." />
+  <BreadcrumbStructuredData items={[{name:"Home",path:"/"},{name:"Evolve",path:"/evolve/"}]} />
   <PageHero eyebrow="Evolve" title="Keep improving the value, resilience and performance of your platforms." lead="Embed operational ownership, intelligent automation, FinOps and continuous improvement so cloud and AI capabilities remain secure, effective and accountable."/>
   <section className="section-pad"><div className="content-intro"><p className="section-kicker">The challenge</p><h2>Go-live is the start of operational accountability.</h2><p>Cloud and AI environments change continuously. Costs drift, services evolve, controls weaken and teams need reliable ways to detect, decide and improve without creating operational risk.</p></div><div className="challenge-grid"><article><h3>Reactive operations</h3><p>Limited observability, inconsistent runbooks and operational knowledge concentrated in individuals.</p></article><article><h3>Cost and value drift</h3><p>Cloud and AI spend that is difficult to attribute, govern or connect to measurable outcomes.</p></article><article><h3>Accumulating risk</h3><p>Configuration drift, recovery uncertainty, unreviewed access and controls that do not keep pace with change.</p></article></div></section>
   <section className="section-pad capabilities-section"><div className="content-intro"><p className="section-kicker">Evolve capabilities</p><h2>Improve continuously, with clear ownership.</h2></div><div className="capability-detail-grid">
@@ -23,6 +25,10 @@ export default function EvolvePage() {
    <article><span>05 / AI OPERATIONS</span><h3>AI evaluation and monitoring</h3><p>Quality, groundedness, latency, cost, usage, safety and model or agent lifecycle monitoring.</p></article>
    <article><span>06 / ADOPTION</span><h3>Adoption and continuous improvement</h3><p>Service ownership, workforce adoption, outcome measurement, operating model refinement and capability transfer.</p></article>
   </div></section>
+  <section className="section-pad seo-related-section">
+   <div className="seo-related-copy"><p className="section-kicker">Intelligent operations</p><h2>Moving beyond reactive cloud operations?</h2><p>Explore how bounded agentic workflows, human approval, operational observability and FinOps disciplines can support more accountable cloud and AI operations.</p></div>
+   <a className="seo-related-link" href="/agentic-cloud-operations/">Explore Agentic Cloud Operations &amp; AI FinOps <span>↗</span></a>
+  </section>
   <section className="section-pad evolve-method"><div className="content-intro"><p className="section-kicker">Continuous improvement</p><h2>Measure. Learn. Improve. Repeat.</h2><p>Navoraa works with client teams to connect operational signals and business outcomes to a prioritised improvement backlog.</p></div><div className="process-grid"><article><span>01</span><h3>Observe</h3><p>Establish service, cost, security, reliability and AI outcome baselines.</p></article><article><span>02</span><h3>Evaluate</h3><p>Assess drift, incidents, performance, adoption, cost and control effectiveness.</p></article><article><span>03</span><h3>Improve</h3><p>Prioritise corrective work, automation and architecture uplift.</p></article><article><span>04</span><h3>Assure</h3><p>Review outcomes, evidence, ownership and the next improvement cycle.</p></article></div><div className="deliverable-panel"><h3>Typical deliverables</h3><ul><li>Operational maturity and service improvement baseline.</li><li>FinOps and cost optimisation recommendations.</li><li>Observability, automation and operational runbook uplift.</li><li>AI evaluation, monitoring and assurance approach.</li><li>Resilience and security improvement roadmap.</li></ul></div></section>
   <section className="section-pad evolution-guardrails"><p className="section-kicker">Safe automation</p><h2>Autonomy with accountability.</h2><p>Operational agents should begin with narrow, observable tasks. Any ability to change production systems, alter access or affect service availability must be bounded by approved identities, policy checks, change control and human oversight appropriate to the risk.</p></section>
   <section className="section-pad faq"><div className="faq-intro"><p className="section-kicker">Common questions</p><h2>Keep technology performing.</h2><p>Practical answers about operations, optimisation and resilience.</p></div><FAQList items={faqs}/></section>

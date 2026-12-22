@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { CTASection, FAQList, FrameworkDownload, PageHero, SiteShell } from "../components/site";
+import { BreadcrumbStructuredData, CTASection, FAQList, FrameworkDownload, PageHero, ServiceStructuredData, SiteShell } from "../components/site";
 export const metadata: Metadata = {
-  title: "Advise | Enterprise AI Strategy, Governance and Architecture",
-  description: "Independent enterprise AI strategy, AI readiness, governance, cloud assessment and enterprise architecture advisory from Navoraa.",
+  title: "Enterprise AI Readiness & Governance Advisory Perth",
+  description: "Independent Perth advisory for enterprise AI readiness, AI governance, Azure and Microsoft 365 assessments, enterprise architecture and transformation roadmaps.",
   alternates: { canonical: "https://navoraa.com.au/advise/" },
 };
 const faqs = [
@@ -13,6 +13,8 @@ const faqs = [
 ];
 export default function AdvisePage() {
  return <SiteShell><main>
+  <ServiceStructuredData name="Enterprise AI and Cloud Advisory" serviceType="Enterprise AI readiness, governance and architecture advisory" path="/advise/" description="Independent advisory for enterprise AI strategy, readiness, governance, Microsoft Cloud assessments and enterprise architecture." />
+  <BreadcrumbStructuredData items={[{name:"Home",path:"/"},{name:"Advise",path:"/advise/"}]} />
   <PageHero eyebrow="Advise" title="Make confident decisions before committing to change." lead="Independent strategy, readiness, governance and architecture advice to help leaders understand where they are, where to go and what to do next." secondary="Download the AI Readiness Framework" secondaryHref="#framework-download"/>
   <section className="section-pad"><div className="content-intro"><p className="section-kicker">The challenge</p><h2>Complex decisions need an independent view.</h2><p>AI and cloud initiatives can become fragmented when strategic goals, risk appetite, data, architecture and delivery plans are considered separately. Navoraa connects these perspectives before investment and implementation decisions are locked in.</p></div><div className="challenge-grid"><article><h3>Unclear priorities</h3><p>Too many technology opportunities and no agreed way to compare business value, readiness and risk.</p></article><article><h3>Governance uncertainty</h3><p>Unclear decision rights, policies and assurance practices for AI, cloud and sensitive information.</p></article><article><h3>Architecture constraints</h3><p>Platform, data and integration decisions that limit security, scale, resilience or future choice.</p></article></div></section>
   <section className="section-pad capabilities-section"><div className="content-intro"><p className="section-kicker">Advisory capabilities</p><h2>Set direction. Reduce uncertainty. Create a practical plan.</h2></div><div className="capability-detail-grid">
@@ -23,6 +25,10 @@ export default function AdvisePage() {
    <article><span>ARCHITECTURE</span><h3>Enterprise architecture and roadmaps</h3><p>Target-state architecture, platform strategy, technology options, investment sequencing and independent design assurance.</p></article>
    <article><span>SECURITY</span><h3>Security and resilience advisory</h3><p>Technology risk, cloud security posture, governance and security improvement priorities, using Australian guidance where relevant.</p></article>
   </div></section>
+  <section className="section-pad seo-related-section">
+   <div className="seo-related-copy"><p className="section-kicker">Flagship assessment</p><h2>Need a structured view of AI readiness?</h2><p>Explore the Navoraa Enterprise AI Readiness Assessment, including its seven dimensions, five maturity levels, evidence-led methodology and roadmap outputs.</p></div>
+   <a className="seo-related-link" href="/enterprise-ai-readiness-assessment/">Explore the Enterprise AI Readiness Assessment <span>↗</span></a>
+  </section>
   <section className="section-pad assessment-method">
    <div className="content-intro"><p className="section-kicker">Assessment methodology</p><h2>Discover. Assess. Prioritise. Roadmap.</h2><p>The Navoraa Enterprise AI Readiness Framework is a Navoraa-developed approach combining a practical maturity model with recognised references where relevant.</p></div>
    <div className="process-grid"><article><span>01</span><h3>Discover</h3><p>Clarify goals, operating context, risk appetite and stakeholders.</p></article><article><span>02</span><h3>Assess</h3><p>Interviews, structured questionnaires, document reviews and technical workshops.</p></article><article><span>03</span><h3>Prioritise</h3><p>Rank opportunities using value, feasibility, risk, data and organisational readiness.</p></article><article><span>04</span><h3>Roadmap</h3><p>Sequence initiatives across 12–24 months with a detailed first 90 days.</p></article></div>

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { SiteShell } from "../components/site";
 export const metadata: Metadata = {
- title: "Contact Navoraa | Discuss Your AI Opportunity",
- description: "Contact Navoraa to discuss enterprise AI transformation, cloud architecture, security and platform engineering requirements.",
+ title: "Contact Navoraa | Enterprise AI Consultants Perth",
+ description: "Contact Navoraa in Perth to discuss enterprise AI strategy, AI readiness, Azure architecture, agentic AI, cloud security and platform engineering.",
  alternates: { canonical: "https://navoraa.com.au/contact/" },
 };
 const response = "Thank you for contacting Navoraa. Your enquiry has been received. A member of the Navoraa team will review your requirements and respond within one business day.\n\nIf your enquiry is urgent, email lead@navoraa.com.au.\n\nNavoraa Pty Ltd";

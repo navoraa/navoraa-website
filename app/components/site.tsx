@@ -159,3 +159,72 @@ export function AssessmentDimensions() {
   ];
   return <ol className="dimension-list">{dimensions.map((item, index) => <li key={item}><span>{String(index + 1).padStart(2, "0")}</span>{item}</li>)}</ol>;
 }
+
+
+type StructuredDataProps = { data: Record<string, unknown> };
+
+export function StructuredData({ data }: StructuredDataProps) {
+  const json = JSON.stringify(data).replace(/</g, "\\u003c");
+  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />;
+}
+
+export function ServiceStructuredData({
+  name,
+  description,
+  serviceType,
+  path
+}: {
+  name: string;
+  description: string;
+  serviceType: string;
+  path: string;
+}) {
+  const url = "https://navoraa.com.au" + path;
+  return (
+    <StructuredData data={{
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "@id": url + "#service",
+      name,
+      description,
+      serviceType,
+      url,
+      provider: { "@id": "https://navoraa.com.au/#organization" },
+      areaServed: [
+        { "@type": "City", name: "Perth" },
+        { "@type": "AdministrativeArea", name: "Western Australia" },
+        { "@type": "Country", name: "Australia" }
+      ]
+    }} />
+  );
+}
+
+export function BreadcrumbStructuredData({ items }: { items: { name: string; path: string }[] }) {
+  return (
+    <StructuredData data={{
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: items.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.name,
+        item: "https://navoraa.com.au" + item.path
+      }))
+    }} />
+  );
+}
+
+export function PersonStructuredData() {
+  return (
+    <StructuredData data={{
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://navoraa.com.au/about/#amit-kumar",
+      name: "Amit Kumar",
+      jobTitle: "Founder and Principal Consultant",
+      description: "Enterprise cloud, AI, infrastructure and security leader with more than 25 years of professional experience.",
+      worksFor: { "@id": "https://navoraa.com.au/#organization" },
+      sameAs: ["https://navoraa.github.io/amit-profile/"]
+    }} />
+  );
+}

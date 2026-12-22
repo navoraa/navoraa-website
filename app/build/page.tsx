@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { CTASection, FAQList, PageHero, SiteShell } from "../components/site";
+import { BreadcrumbStructuredData, CTASection, FAQList, PageHero, ServiceStructuredData, SiteShell } from "../components/site";
 export const metadata: Metadata = {
- title: "Build | Enterprise AI Platforms, Agentic AI and Azure Foundations",
- description: "Design and build secure enterprise AI platforms, agentic solutions, Azure landing zones and Microsoft Cloud foundations with Navoraa.",
+ title: "Azure AI Platform Architecture & Agentic AI Delivery",
+ description: "Design secure Azure AI platforms, enterprise landing zones, Microsoft Foundry foundations, AI integrations and governed agentic solutions with Navoraa.",
  alternates: { canonical: "https://navoraa.com.au/build/" },
 };
 const faqs = [
@@ -13,6 +13,8 @@ const faqs = [
 ];
 export default function BuildPage() {
  return <SiteShell><main>
+  <ServiceStructuredData name="Azure AI Platform and Landing Zone Architecture" serviceType="Azure AI platform architecture and implementation" path="/build/" description="Design and implementation of secure Azure AI platforms, enterprise landing zones, integrations and governed agentic solutions." />
+  <BreadcrumbStructuredData items={[{name:"Home",path:"/"},{name:"Build",path:"/build/"}]} />
   <PageHero eyebrow="Build" title="Engineer secure platforms and AI solutions that are ready for the real world." lead="Turn the strategy into secure, scalable cloud foundations, enterprise AI platforms, integrations and agentic solutions designed for operational use."/>
   <section className="section-pad"><div className="content-intro"><p className="section-kicker">The challenge</p><h2>Moving from proof of concept to production takes engineering discipline.</h2><p>Production solutions need more than a working model or demo. Identity, data, network, security, integration, evaluation, reliability and operational ownership must be designed in from the start.</p></div><div className="challenge-grid"><article><h3>Fragmented foundations</h3><p>Disconnected environments, identity and network patterns that create delivery friction and risk.</p></article><article><h3>Prototype-to-production gap</h3><p>AI experiments that lack governance, evaluation, integration, observability and a support model.</p></article><article><h3>Automation without boundaries</h3><p>Agents and workflows with unclear permissions, approval paths or failure handling.</p></article></div></section>
   <section className="section-pad capabilities-section"><div className="content-intro"><p className="section-kicker">Build capabilities</p><h2>From platform foundations to intelligent solutions.</h2><p>Technical decisions are shaped around business needs, security, data sensitivity, regulatory context and the organisation's existing technology landscape.</p></div><div className="capability-detail-grid">
@@ -23,6 +25,10 @@ export default function BuildPage() {
    <article><span>05 / ENGINEERING</span><h3>Infrastructure as code and DevSecOps</h3><p>Reusable IaC patterns, version control, deployment pipelines, policy as code, testing, security checks and controlled release processes.</p></article>
    <article><span>06 / MICROSOFT 365</span><h3>Microsoft 365 and Copilot enablement</h3><p>Secure configuration, information protection, access review, readiness and deployment support for Microsoft 365 and Copilot capabilities.</p></article>
   </div></section>
+  <section className="section-pad seo-related-section">
+   <div className="seo-related-copy"><p className="section-kicker">Azure AI foundations</p><h2>Designing an AI platform for enterprise use?</h2><p>See the platform architecture, landing-zone considerations, security controls, engineering practices and operational foundations Navoraa considers for Azure AI workloads.</p></div>
+   <a className="seo-related-link" href="/azure-ai-platform/">Explore Azure AI Platform Architecture <span>↗</span></a>
+  </section>
   <section className="section-pad build-method"><div className="content-intro"><p className="section-kicker">Delivery approach</p><h2>Architect for the outcome. Build for operations.</h2><p>Build engagements use Navoraa's seven-stage Transformation Delivery Framework, tailored to the scope and delivery model.</p></div><div className="process-grid"><article><span>01</span><h3>Discover + Assess</h3><p>Understand the current environment, constraints, controls and delivery outcomes.</p></article><article><span>02</span><h3>Define + Design</h3><p>Confirm requirements, target architecture, engineering standards and acceptance criteria.</p></article><article><span>03</span><h3>Build</h3><p>Implement the platform or solution with reusable patterns, testing and assurance.</p></article><article><span>04</span><h3>Transition</h3><p>Transfer knowledge, operational procedures, ownership and improvement backlog.</p></article></div><div className="deliverable-panel"><h3>Typical deliverables</h3><ul><li>Approved solution architecture and implementation design.</li><li>Deployed cloud or AI platform foundations and security controls.</li><li>Infrastructure-as-code modules and deployment pipelines where agreed.</li><li>Integration components, agent configurations and evaluation artefacts.</li><li>Operational handover, runbooks and knowledge transfer.</li></ul></div></section>
   <section className="section-pad responsible-build"><p className="section-kicker">Enterprise Agentic AI guardrails</p><h2>Useful autonomy.<br/><span>Explicit boundaries.</span></h2><div className="guardrail-grid"><div><strong>Human approval</strong><p>Approval gates for sensitive, consequential or externally visible actions.</p></div><div><strong>Least privilege</strong><p>Constrained identities, tools, data access and execution scope.</p></div><div><strong>Evaluation</strong><p>Test cases, groundedness checks, quality measures and regression evaluation.</p></div><div><strong>Observability</strong><p>Telemetry, traceability, cost and performance monitoring, plus clear fallbacks.</p></div></div></section>
   <section className="section-pad faq"><div className="faq-intro"><p className="section-kicker">Common questions</p><h2>Build with confidence.</h2><p>How Navoraa approaches platform and solution delivery.</p></div><FAQList items={faqs}/></section>

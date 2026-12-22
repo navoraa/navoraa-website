@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { CTASection, PageHero, SiteShell } from "../components/site";
+import { CTASection, PageHero, PersonStructuredData, SiteShell } from "../components/site";
 export const metadata: Metadata = {
- title: "About Navoraa | Independent Enterprise Cloud and AI Advisory",
- description: "Meet Navoraa, a Perth-based independent enterprise cloud, AI, security and architecture consultancy led by a principal architect with 25+ years of experience.",
+ title: "About Navoraa | Independent AI & Microsoft Cloud Consultancy Perth",
+ description: "Meet Navoraa, an independent Perth enterprise AI and Microsoft Cloud consultancy led by founder Amit Kumar, with 25+ years of professional technology experience.",
  alternates: { canonical: "https://navoraa.com.au/about/" },
 };
 export default function AboutPage() {
@@ -16,6 +16,7 @@ export default function AboutPage() {
   ["07","Optimise","Measure outcomes, improve performance and refine the operating model."],
  ];
  return <SiteShell><main>
+  <PersonStructuredData />
   <PageHero eyebrow="About Navoraa" title="Independent thinking. Purposeful architecture. Accountable delivery." lead="Navoraa is an independent Perth-based consultancy helping organisations make consequential cloud and AI decisions—and turn them into secure, scalable and operable outcomes." secondary="Explore how we work" secondaryHref="#methodology"/>
   <section className="section-pad about-founder">
    <div className="founder-photo"><img src="/about/amit-kumar.jpg" alt="Amit Kumar, founder and principal consultant of Navoraa" width="1080" height="1616"/><span>Founder &amp; Principal Consultant</span></div>

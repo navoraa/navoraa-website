@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { CTASection, FAQList, PageHero, PathwayCard, SiteShell } from "./components/site";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Transformation, Azure Cloud & Security Consulting Perth",
-  description: "Navoraa helps Australian organisations turn enterprise AI ambition into secure, scalable and measurable outcomes through strategy, governance, Microsoft Cloud architecture and accountable delivery.",
+  title: "Enterprise AI Consulting Perth | Microsoft Cloud & AI",
+  description: "Independent Perth consultancy for enterprise AI strategy, governance, Microsoft Azure architecture and secure AI delivery across Western Australia and Australia.",
   alternates: { canonical: "https://navoraa.com.au/" },
-  openGraph: { title: "Turning Enterprise AI Ambition into Intelligent Business Outcomes | Navoraa", description: "Independent enterprise AI strategy, governance, Microsoft Cloud architecture and agentic innovation for Australian organisations.", url: "https://navoraa.com.au/" },
+  openGraph: { title: "Enterprise AI Consulting Perth | Microsoft Cloud & AI | Navoraa", description: "Independent enterprise AI strategy, governance, Microsoft Azure architecture and secure delivery for organisations across WA and Australia.", url: "https://navoraa.com.au/" },
 };
 
 const faqs = [
@@ -16,15 +16,7 @@ const faqs = [
 ];
 
 export default function HomePage() {
-  const org = {
-    "@context": "https://schema.org",
-    "@graph": [
-      { "@type": "Organization", "@id": "https://navoraa.com.au/#organization", name: "Navoraa Pty Ltd", url: "https://navoraa.com.au/", email: "lead@navoraa.com.au", description: "Perth-based enterprise AI, Microsoft Cloud, security and platform engineering consultancy serving organisations across Australia.", areaServed: [{ "@type": "AdministrativeArea", name: "Western Australia" }, { "@type": "Country", name: "Australia" }] },
-      { "@type": "WebSite", "@id": "https://navoraa.com.au/#website", name: "Navoraa", url: "https://navoraa.com.au/", inLanguage: "en-AU" }
-    ]
-  };
   return <SiteShell><main>
-    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org).replace(/</g, "\\u003c") }} />
     <PageHero eyebrow="Enterprise AI transformation · Perth and Australia" title="Turning Enterprise AI Ambition into Intelligent Business Outcomes." lead="Combining enterprise AI strategy, governance, Microsoft Cloud architecture and agentic innovation, we help organisations turn emerging technology into secure, scalable and measurable business outcomes." secondary="Explore the transformation journey" secondaryHref="/enterprise-ai/" />
     <section className="brand-promise section-pad">
       <p className="section-kicker">The Navoraa promise</p>
@@ -48,6 +40,15 @@ export default function HomePage() {
         <PathwayCard number="01" title="Advise" description="Independent guidance to make confident decisions, understand readiness and set a realistic direction." href="/advise/" capabilities={["AI strategy and readiness","Governance and risk advisory","Cloud and M365 assessments","Architecture and roadmaps"]} />
         <PathwayCard number="02" title="Build" description="Secure, reusable platforms and AI solutions designed for enterprise integration and operations." href="/build/" capabilities={["AI platforms and landing zones","Agentic AI and automation","Azure cloud foundations","Copilot and M365 enablement"]} />
         <PathwayCard number="03" title="Evolve" description="Improve performance, control, reliability and the value realised from technology investments." href="/evolve/" capabilities={["Agentic cloud operations","AI FinOps and optimisation","Platform engineering","Cyber resilience and improvement"]} />
+      </div>
+    </section>
+
+    <section className="section-pad seo-feature-section">
+      <div className="content-intro"><p className="section-kicker">Focused expertise</p><h2>Start with the capability your organisation needs.</h2><p>Explore three specialist service areas that connect Navoraa's advisory, engineering and operational pathways.</p></div>
+      <div className="seo-feature-grid">
+        <a className="seo-feature-card" href="/enterprise-ai-readiness-assessment/"><span>01 / ADVISE</span><h3>Enterprise AI Readiness Assessment</h3><p>Establish an evidence-based maturity baseline, prioritise opportunities and develop a responsible adoption roadmap.</p><b>Explore the assessment ↗</b></a>
+        <a className="seo-feature-card" href="/azure-ai-platform/"><span>02 / BUILD</span><h3>Azure AI Platform &amp; Landing Zone</h3><p>Design secure, governed Azure foundations for enterprise AI services, data, integration and production operations.</p><b>Explore platform architecture ↗</b></a>
+        <a className="seo-feature-card" href="/agentic-cloud-operations/"><span>03 / EVOLVE</span><h3>Agentic Cloud Operations &amp; AI FinOps</h3><p>Improve operational insight, cost accountability and controlled automation across cloud and AI environments.</p><b>Explore intelligent operations ↗</b></a>
       </div>
     </section>
 
