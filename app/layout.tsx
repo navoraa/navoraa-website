@@ -21,7 +21,7 @@ const globalStructuredData = {
       email: "lead@navoraa.com.au",
       description,
       areaServed: [
-        { "@type": "AdministrativeArea", name: "Perth, Western Australia" },
+        { "@type": "City", name: "Perth" },
         { "@type": "AdministrativeArea", name: "Western Australia" },
         { "@type": "Country", name: "Australia" }
       ],
