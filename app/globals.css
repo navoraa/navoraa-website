@@ -1054,3 +1054,121 @@ textarea:focus-visible, summary:focus-visible {
   mix-blend-mode: normal;
   filter: brightness(0) saturate(100%) invert(49%) sepia(29%) saturate(1098%) hue-rotate(337deg) brightness(91%) contrast(88%);
 }
+
+
+/* Phase 2 SEO/AEO content modules — retain the Premium Copper design system. */
+.seo-feature-section { background: #fffdf9; }
+.seo-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+.seo-feature-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 255px;
+  padding: 25px;
+  border: 1px solid rgba(32,32,31,.10);
+  border-radius: 11px;
+  background: #f8f5ef;
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+.seo-feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(185,104,67,.45);
+  box-shadow: 0 18px 42px rgba(32,32,31,.08);
+}
+.seo-feature-card>span {
+  color: #a95534;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: .13em;
+}
+.seo-feature-card h3 {
+  margin: 27px 0 11px;
+  font-size: 22px;
+  line-height: 1.15;
+  letter-spacing: -.035em;
+}
+.seo-feature-card p {
+  margin: 0 0 22px;
+  color: #716b64;
+  font-size: 12px;
+  line-height: 1.75;
+}
+.seo-feature-card b {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(32,32,31,.12);
+  color: #a95534;
+  font-size: 10px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.seo-related-section {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+  background: #f0ebe3;
+}
+.seo-related-copy { max-width: 760px; }
+.seo-related-copy h2 {
+  margin: 0 0 16px;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.05;
+  letter-spacing: -.055em;
+}
+.seo-related-copy>p:last-child {
+  margin: 0;
+  max-width: 700px;
+  color: #716b64;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.seo-related-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  flex: 0 0 auto;
+  max-width: 360px;
+  padding: 15px 18px;
+  border: 1px solid #b96843;
+  border-radius: 7px;
+  color: #a95534;
+  font-size: 11px;
+  font-weight: 850;
+}
+.seo-related-link:hover { background: #b96843; color: #fffdf9; }
+.seo-answer-panel {
+  margin-top: 30px;
+  padding: 26px 28px;
+  border-left: 3px solid #b96843;
+  border-radius: 0 9px 9px 0;
+  background: #f1e5d7;
+  color: #514238;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.seo-answer-panel strong { color: #20201f; }
+.seo-topic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+.seo-topic-grid article {
+  padding: 23px;
+  border: 1px solid rgba(32,32,31,.09);
+  border-radius: 10px;
+  background: #fffdf9;
+}
+.seo-topic-grid h3 { margin: 0 0 10px; font-size: 18px; line-height: 1.2; }
+.seo-topic-grid p { margin: 0; color: #716b64; font-size: 12px; line-height: 1.75; }
+.seo-inline-link { color: #a95534; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+@media(max-width:760px) {
+  .seo-feature-grid, .seo-topic-grid { grid-template-columns: 1fr; }
+  .seo-feature-card { min-height: 0; }
+  .seo-related-section { display: block; }
+  .seo-related-link { margin-top: 24px; max-width: none; width: 100%; }
+}
