@@ -191,7 +191,7 @@ export function ServiceStructuredData({
       url,
       provider: { "@id": "https://navoraa.com.au/#organization" },
       areaServed: [
-        { "@type": "AdministrativeArea", name: "Perth, Western Australia" },
+        { "@type": "City", name: "Perth" },
         { "@type": "AdministrativeArea", name: "Western Australia" },
         { "@type": "Country", name: "Australia" }
       ]
